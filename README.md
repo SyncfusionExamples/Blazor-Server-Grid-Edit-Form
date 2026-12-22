@@ -4,7 +4,7 @@
 
 This sample demonstrates how to perform CRUD operations in a Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) by integrating Blazor `EditForm` components into the editing workflow. Instead of editing records directly inside the Grid, records are edited through a dedicated page that is reached through navigation, providing an experience similar to MVC scaffolding patterns. The sample shows how a Blazor Server application can combine DataGrid data presentation with form-based editing to separate record management from the main Grid view.
 
-## Key Features
+## Features
 
 - Uses the Syncfusion Blazor DataGrid to display and manage records.
 - Demonstrates Create, Read, Update, and Delete (CRUD) operations within a Blazor Server application.
@@ -15,38 +15,39 @@ This sample demonstrates how to perform CRUD operations in a Syncfusion [Blazor 
 
 ## Prerequisites
 
-* Visual Studio 2022 or Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Checkout this repository to a location on your local machine.
-2. Open `GridEditFormSample.sln` using Visual Studio 2022.
-3. Restore the NuGet packages by rebuilding the solution.
-4. Build the application to ensure all dependencies are resolved successfully.
-5. Run the project.
-6. Navigate to the page that hosts the Syncfusion DataGrid sample.
-7. Use the available CRUD actions and edit a record through the dedicated EditForm page to review the navigation-based editing workflow.
+* Checkout this project to a location in your disk.
+* Open the project (`GridEditFormSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `GridEditFormSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-## Project Structure
+Open the URL displayed in the terminal after the application starts.
 
-- `Pages/` — contains the Razor pages that host the Syncfusion DataGrid and the EditForm-based editing experience.
-- `Data/` — contains the sample data model and data access logic used by the Grid and EditForm workflow.
-- `Shared/` — contains shared layout and application components consumed by the sample pages.
-
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
